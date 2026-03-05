@@ -83,3 +83,11 @@ require("coc")
 require("agent")
 require("netrw")
 require("gh")
+vim.api.nvim_create_autocmd("OptionSet", {
+  pattern = "diff",
+  callback = function()
+    if vim.v.option_new == "1" then
+      vim.opt_local.foldenable = false
+    end
+  end,
+})
