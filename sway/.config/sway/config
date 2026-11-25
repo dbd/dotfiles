@@ -52,8 +52,10 @@ include ~/.config/sway/outputs
     # Start your launcher
     bindsym $mod+d exec $menu
 
-    bindcode $mod+112 opacity plus 0.05
-    bindcode $mod+117 opacity minus 0.05
+    # bindcode $mod+112 opacity plus 0.05
+    # bindcode $mod+117 opacity minus 0.05
+    bindsym $mod+Alt+$up opacity plus 0.05
+    bindsym $mod+Alt+$down opacity minus 0.05
     #[14:     wl_keyboard] key: serial: 13279; time: 11728322; key: 117; state: 0 (released)
     #                      sym: Next         (65366), utf8: ''
     #[14:     wl_keyboard] key: serial: 13280; time: 11728832; key: 112; state: 1 (pressed)

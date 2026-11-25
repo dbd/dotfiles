@@ -7,6 +7,4 @@
 config_version: 2
 settings:
   colors.webpage.darkmode.enabled:
-    global: false
-  content.notifications.enabled:
-    https://us.ecoflow.com: false
+    global: true
