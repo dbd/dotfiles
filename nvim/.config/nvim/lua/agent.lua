@@ -18,7 +18,7 @@ function M.toggle_agent()
         vim.cmd("startinsert")
     else
         vim.cmd("rightbelow vsplit | enew")
-        vim.fn.termopen("codex")
+        vim.fn.termopen("codex --no-alt-screen")
         agent_buf = vim.api.nvim_get_current_buf()
         vim.cmd("startinsert")
     end
