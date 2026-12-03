@@ -5,10 +5,12 @@ vim.api.nvim_set_keymap("n", "<C-N>", ":noh<cr>", {})
 vim.api.nvim_set_keymap("n", "<C-T>", ":tabnew<cr>", {})
 vim.api.nvim_set_keymap("n", "<C-Q>", ":tabc<cr>", {})
 
-vim.api.nvim_set_keymap("n", "<C-J>", "<C-W>j", {})
-vim.api.nvim_set_keymap("n", "<C-K>", "<C-W>k", {})
-vim.api.nvim_set_keymap("n", "<C-L>", "<C-W>l", {})
-vim.api.nvim_set_keymap("n", "<C-H>", "<C-W>h", {})
+vim.keymap.set("n", "<leader>x", "<cmd>close<CR>", { silent = true, desc = "Close current pane" })
+
+vim.api.nvim_set_keymap("n", "<C-J>", "<C-W>j", { noremap = true })
+vim.api.nvim_set_keymap("n", "<C-K>", "<C-W>k", { noremap = true })
+vim.api.nvim_set_keymap("n", "<C-L>", "<C-W>l", { noremap = true })
+vim.api.nvim_set_keymap("n", "<C-H>", "<C-W>h", { noremap = true })
 
 vim.api.nvim_set_keymap("n","<leader>T", "j:s# #,#g<CR>:noh<CR>", {})
 vim.api.nvim_set_keymap("n","<leader>b", ":CocCommand editor.action.formatDocument<CR>", {})
